@@ -3,15 +3,12 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ahmedjasarevic)
 ### Hi there 👋
-I am Ahmed Jasarevic, Student at  Polytechnic Faculty.
+Full-Stack Software Engineer with 4+ years of experience building SaaS platforms, AI-powered applications, automation systems, and custom business solutions.
 
 <p style="text-align: left;">
     <br>
     <img  src="https://komarev.com/ghpvc/?username=ahmedjasarevic&label=Profile%20views&color=0e75b6&style=flat" alt="ahmedjasarevic" /> 
 </p>
-
-
-- 🌱 I’m currently learning **.NET MAUI**
 
 - 👨‍💻 All of my projects are available at [Portfolio](https://ahmedjasarevic.github.io/)
 
